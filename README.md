@@ -1,42 +1,58 @@
-📊 Project Overview
-This project involves a detailed analysis of Blinkit’s sales data to identify trends and patterns that influence business growth. By utilizing Power BI, I conducted data cleaning, data modeling, and data visualization to create an interactive dashboard that answers critical business questions.
+# 🛒 BLINKIT SALES ANALYSIS DASHBOARD
+> **An End-to-End Power BI Data Analytics Project**
 
-🚀 Key Features
-KPI Tracking: Real-time visibility into Total Sales ($1.20M), Average Sales ($141), Number of Items sold (8,523), and Average Customer Rating (3.9).
+---
 
-Granular Analysis: Breakdowns by Item Fat Content (Low Fat vs. Regular) and Item Type (Fruits, Snacks, Household, etc.).
+# 📊 PROJECT OVERVIEW
+This repository contains a comprehensive **Blinkit Sales Performance Dashboard** built using Power BI. The goal of this project is to analyze grocery sales data to uncover insights into consumer behavior, outlet performance, and inventory distribution for India's leading quick-commerce platform.
 
-Outlet Performance: Insights into sales based on Outlet Establishment Year, Size (Small, Medium, High), and Location (Tier 1, Tier 2, Tier 3).
+---
 
-Interactive Slicers: Filters for Outlet Location, Size, and Item Type to allow for customized data exploration.
+# 🚀 KEY PERFORMANCE INDICATORS (KPIs)
+The dashboard tracks the following high-level metrics across 8,500+ data points:
 
-Dynamic Visuals: Donut charts, Bar charts, Line graphs, and Funnel charts that update instantly based on user selection.
+* **Total Sales:** $1.20M (Overall Revenue)
+* **Average Sales:** $141 (Per Order Value)
+* **Total Items:** 8,523 (Transaction Volume)
+* **Average Rating:** 3.9 / 5.0 (Customer Satisfaction)
 
-🛠️ Tools & Technologies
-Power BI: Data Visualization and Dashboarding.
+---
 
-Power Query: Data Cleaning and Transformation (ETL).
+# 🛠️ TECH STACK & TOOLS
+* **Visualization:** Power BI Desktop
+* **Data Cleaning:** Power Query (ETL)
+* **Analytical Logic:** DAX (Data Analysis Expressions)
+* **Data Source:** MS Excel
 
-DAX (Data Analysis Expressions): Created custom measures for KPIs and field parameters for dynamic switching between metrics.
+---
 
-Excel: Source data format.
+# 🔍 CORE ANALYSIS SECTIONS
 
-📈 Key Insights
-Fat Content: Products with Low Fat content significantly outperform Regular products in terms of sales volume.
+## 📦 PRODUCT ANALYSIS
+* **Fat Content:** Comparison between Low Fat and Regular products.
+* **Item Type:** Performance of 16+ categories including Fruits, Snacks, and Household items.
+* **Item Visibility:** Correlation between product placement and sales volume.
 
-Outlet Location: Tier 3 cities contribute the highest revenue, followed by Tier 2 and Tier 1.
+## 🏢 OUTLET ANALYSIS
+* **Establishment Trend:** Sales growth tracking from 2010 to 2022.
+* **Outlet Size:** Performance comparison between Small, Medium, and High-capacity stores.
+* **Location Tiers:** Revenue breakdown across Tier 1, Tier 2, and Tier 3 cities.
 
-Top Categories: Fruits, Vegetables, and Snack Foods are the highest-selling categories across all outlets.
+---
 
-Establishment Impact: Outlets established in 2018 show the highest performance peaks compared to older or newer branches.
+# ⚡ DYNAMIC FEATURES
+* **Field Parameters:** A custom toggle that allows the user to switch the *entire* dashboard view between **Total Sales**, **Average Sales**, **Number of Items**, and **Average Rating** with a single click.
+* **Interactive Slicers:** Deep-dive filters for City Tier, Outlet Size, and Item Categories.
+* **Cross-Filtering:** Selecting a specific chart element (e.g., "Tier 3") automatically updates all other visuals to reflect that segment.
 
-📋 How to Use
-Download the .pbix file from this repository.
+---
 
-Open the file in Power BI Desktop.
+# 📖 HOW TO RUN
+1. Clone this repository.
+2. Open the `.pbix` file using **Power BI Desktop**.
+3. Ensure the data source path points to the included `Blinkit_Grocery_Data.xlsx` file.
 
-Use the "Metrics" slicer to toggle the entire dashboard view between Total Sales, Average Sales, Number of Items, and Average Rating.
+---
 
-Interact with the various charts to filter data by specific outlet or product categories.
-
-Video Reference: This project was developed following the tutorial by Data Tutorials Watch here.
+### **Reference**
+Developed following the instructional guide by **Data Tutorials**.
